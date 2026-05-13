@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Predictor Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Placement Predictor Testing</h1>
+
+    <form action="/predict" method="post" enctype="multipart/form-data">
+        <input 
+            type="text" 
+            name="github_url" 
+            placeholder="Enter GitHub URL"
+            required
+        />
+
+        <input 
+            type="number" 
+            name="mcq_score" 
+            placeholder="Enter MCQ Score"
+            required
+        />
+
+        <input 
+            type="number" 
+            name="coding_score" 
+            placeholder="Enter Coding Score"
+            required
+        />
+
+        <input 
+            type="file" 
+            name="resume" 
+            accept=".pdf,.doc,.docx"
+            required
+        />
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
