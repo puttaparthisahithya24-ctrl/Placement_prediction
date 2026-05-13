@@ -1,0 +1,28 @@
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Root level logs and temps
+*.log
+uvicorn.log
+output.txt
+sl_info.txt
+sl_ver.txt
+.dist/
+
+# Env
+.env
